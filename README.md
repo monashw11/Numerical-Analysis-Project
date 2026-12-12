@@ -82,3 +82,8 @@ python full_program.py
 * **Smooth Functions Requiring High Precision:** Romberg Integration achieves rapid convergence by reusing prior evaluations and extrapolating out truncation errors.
 * **Expensive Function Evaluations:** Gauss-Legendre Quadrature delivers maximum polynomial accuracy ($2n - 1$) using minimal sample points.
 * **Infinite Domains:** Applying the $x = 1/t$ substitution converts improper integrals into bounded intervals solvable with standard quadrature rules.
+* ### 1. Interactive Visualization Studio
+* **Live Studio Link:** [Launch Numerical Integration Visual Studio](https://monashw11.github.io/Numerical-Analysis-Project/methods'%20visualization.html)
+* Open the live link above in your browser, or open **`methods' visualization.html`** locally in any modern web browser (Chrome, Edge, Firefox, Safari) with no installation required[cite: 1, 6, 7].
+* **Interactive Controls:** Play/Pause, Next/Prev Step, Replay, Speed adjustment, Clean Stage toggle, and Fullscreen mode.
+* **Keyboard Shortcuts:** `Space` (Play/Pause) · `← / →` (Prev/Next Step) · `R` (Replay) · `1–7` (Switch Tabs).
