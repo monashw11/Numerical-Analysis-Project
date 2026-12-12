@@ -76,7 +76,7 @@ python full_program.py
 
 ---
 * ###  Interactive Visualization Studio
-* **Live Studio Link:** http://127.0.0.1:5500/methods'%20visualization.html
+* **Live Studio Link:**[[Open Interactive Visualization](https://monashw11.github.io/Numerical-Analysis-Project/)]
 * Open the live link above in your browser, or open **`methods' visualization.html`** locally in any modern web browser (Chrome, Edge, Firefox, Safari) with no installation required[cite: 1, 6, 7].
 * **Interactive Controls:** Play/Pause, Next/Prev Step, Replay, Speed adjustment, Clean Stage toggle, and Fullscreen mode.
 * **Keyboard Shortcuts:** `Space` (Play/Pause) · `← / →` (Prev/Next Step) · `R` (Replay) · `1–7` (Switch Tabs).
