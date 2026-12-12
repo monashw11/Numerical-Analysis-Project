@@ -1,3 +1,5 @@
-# Numerical Integration Visual Studio
+# Numerical Integration Interactive Visualization
 
-* **Live Link:** [Launch Numerical Integration Visual Studio](https://monashw11.github.io/Numerical-Analysis-Project/methods'%20visualization.html)
+Open the live visualization in your browser:
+
+[Open Interactive Visualization](https://monashw11.github.io/Numerical-Analysis-Project/)
